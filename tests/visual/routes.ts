@@ -1,5 +1,7 @@
 export const routes = [
   { name: "home", path: "/" },
+  { name: "pfs-connect", path: "/pfs-connect" },
+  { name: "pfs-connect-migration", path: "/pfs-connect/migration" },
   { name: "about", path: "/about" },
   { name: "contact", path: "/contact" },
   { name: "how-we-work", path: "/how-we-work" },

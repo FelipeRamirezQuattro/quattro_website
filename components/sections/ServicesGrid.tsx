@@ -11,11 +11,20 @@ import {
   Layers,
   Users,
   ArrowRight,
+  Network,
 } from "lucide-react";
 import TiltCard from "@/components/ui/TiltCard";
 import AnimatedSection, { AnimatedItem } from "@/components/ui/AnimatedSection";
 
 const cards = [
+  {
+    Icon: Network,
+    title: "PFS Connect",
+    body: "The right tools, connected and supported: software selection, setup, migration, integration, training, and ongoing support for your business systems.",
+    cta: "Explore PFS Connect",
+    href: "/pfs-connect",
+    glow: "rgba(56,189,248,0.3)",
+  },
   {
     Icon: Bot,
     title: "AI Solutions & Automation",

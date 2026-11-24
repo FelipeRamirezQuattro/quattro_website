@@ -8,6 +8,11 @@ export const navItems: NavItem[] = [
     href: "/services",
     children: [
       {
+        label: "PFS Connect",
+        href: "/pfs-connect",
+        description: "Software, migration, integration, and training",
+      },
+      {
         label: "AI Solutions",
         href: "/services/ai-solutions",
         description: "Agents, automation, and AI data pipelines",

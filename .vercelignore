@@ -1,0 +1,7 @@
+pfs-connect-source
+test-results
+legacy
+tests
+.claude
+*.md
+!README.md

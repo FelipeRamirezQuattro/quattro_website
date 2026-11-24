@@ -27,9 +27,11 @@ interface Props {
   service: Service;
   Icon: React.ElementType;
   source: string;
+  /** Optional cross-link shown under the hero description. */
+  callout?: { text: string; href: string; label: string };
 }
 
-export default function ServicePageContent({ service, Icon, source }: Props) {
+export default function ServicePageContent({ service, Icon, source, callout }: Props) {
   return (
     <>
       {/* ── Hero ───────────────────────────────────────────────────── */}
@@ -61,6 +63,16 @@ export default function ServicePageContent({ service, Icon, source }: Props) {
                   {service.description}
                 </p>
               </AnimatedItem>
+              {callout && (
+                <AnimatedItem>
+                  <p className="font-body text-pfs-text-secondary mt-6">
+                    {callout.text}{" "}
+                    <a href={callout.href} className="text-pfs-accent underline">
+                      {callout.label}
+                    </a>
+                  </p>
+                </AnimatedItem>
+              )}
             </AnimatedSection>
 
             {service.heroImage && (

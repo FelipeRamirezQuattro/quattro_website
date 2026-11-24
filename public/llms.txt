@@ -1,0 +1,26 @@
+# PFS Connect
+
+> PFS Connect is a technology solutions and implementation service from Paige Financial Services. It helps businesses select, implement, integrate, migrate, and get the most out of their business software, including QuickBooks Online and QuickBooks Desktop, and trains their teams to use it.
+
+## PFS Connect
+
+- [PFS Connect overview](https://quattrosoftware.online/pfs-connect): The six services, how engagements work, how they are priced in principle, and FAQ.
+- [Software Solutions](https://quattrosoftware.online/pfs-connect/software-solutions): Assess your software and decide whether to add an application, upgrade QuickBooks Online, or change systems.
+- [Setup & Implementation](https://quattrosoftware.online/pfs-connect/setup-implementation): Configure applications, map accounts, design workflows, test and document.
+- [Migration](https://quattrosoftware.online/pfs-connect/migration): QuickBooks Desktop to QuickBooks Online and other system moves, in seven phases.
+- [Training & Education](https://quattrosoftware.online/pfs-connect/training): QuickBooks, application-specific and business-process training for your team.
+- [Integration & Automation](https://quattrosoftware.online/pfs-connect/integration-automation): Connect e-commerce, inventory, payroll, CRM and accounts payable tools to QuickBooks.
+- [Ongoing Support](https://quattrosoftware.online/pfs-connect/ongoing-support): Monthly plans or prepaid hours for help after implementation.
+
+## More about PFS Connect
+
+- [How working with us goes](https://quattrosoftware.online/pfs-connect/how-it-works): The seven steps from discovery to optimization, and how PFS Connect fits with Paige Financial Services.
+- [Problems we solve](https://quattrosoftware.online/pfs-connect/problems-we-solve): Common business problems and how we approach them.
+- [How engagements are priced](https://quattrosoftware.online/pfs-connect/pricing): Fixed-fee assessments and projects, monthly or prepaid support.
+- [FAQ](https://quattrosoftware.online/pfs-connect/faq): Answers to common questions.
+
+## Other
+
+- [Contact](https://quattrosoftware.online/contact): Get in touch about your systems.
+- [QuickBooks integration apps](https://quattrosoftware.online/services/quickbooks)
+- [Business software solutions](https://quattrosoftware.online/services/software-solutions)

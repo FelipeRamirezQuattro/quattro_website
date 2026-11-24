@@ -16,6 +16,11 @@ export default function QuickBooksPage() {
       service={service}
       Icon={BarChart3}
       source="quickbooks-cta"
+      callout={{
+        text: "Want help choosing, migrating, or connecting your software?",
+        href: "/pfs-connect",
+        label: "Explore PFS Connect",
+      }}
     />
   );
 }

@@ -201,3 +201,92 @@ a {
     color-scheme: dark;
   }
 }
+
+/* ── PFS Connect page ───────────────────────────────────────────────────── */
+.pc-anchor {
+  scroll-margin-top: 8rem;
+}
+
+/* Real <table> on desktop; stacked label/value cards on phones. */
+.pc-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.95rem;
+}
+.pc-table caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+.pc-table th,
+.pc-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border-light);
+}
+.pc-table thead th {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--color-primary);
+  background: rgba(23, 84, 154, 0.06);
+}
+.pc-table tbody th {
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+@media (max-width: 639px) {
+  .pc-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .pc-table,
+  .pc-table tbody,
+  .pc-table tr,
+  .pc-table th,
+  .pc-table td {
+    display: block;
+  }
+  .pc-table tr {
+    margin-bottom: 0.75rem;
+    border: 1px solid var(--color-border-light);
+    border-radius: 0.75rem;
+    background: #fff;
+    overflow: hidden;
+  }
+  .pc-table th,
+  .pc-table td {
+    border-bottom: 0;
+    padding: 0.5rem 1rem;
+  }
+  .pc-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 600;
+    font-size: 0.8rem;
+    color: var(--color-primary);
+  }
+}
+
+/* Hub diagram: light, looping motion that stops for reduced-motion users */
+@keyframes pcPulse {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+@keyframes pcDash {
+  to { stroke-dashoffset: -24; }
+}
+.pc-node { animation: pcPulse 3.6s ease-in-out infinite; }
+.pc-link { stroke-dasharray: 4 8; animation: pcDash 3s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-node, .pc-link { animation: none; opacity: 1; }
+  html { scroll-behavior: auto; }
+  .pc-motion { transition: none !important; }
+}
