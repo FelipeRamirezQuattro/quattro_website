@@ -1,7 +1,22 @@
 import { ORG_NAME, SITE_URL } from "@/lib/site";
+import { pfs, primaryPhone } from "@/data/contact";
 import { PFS_PATH, faq, hero, services, type ServiceDetailData } from "@/data/pfsConnect";
 
-const provider = { "@type": "Organization", name: ORG_NAME, url: SITE_URL };
+const provider = {
+  "@type": "Organization",
+  name: ORG_NAME,
+  url: pfs.site,
+  email: pfs.email,
+  telephone: primaryPhone.tel,
+  address: pfs.addresses.map((a) => ({
+    "@type": "PostalAddress",
+    streetAddress: a.street,
+    addressLocality: a.city,
+    addressRegion: a.region,
+    postalCode: a.postalCode,
+    addressCountry: "US",
+  })),
+};
 const abs = (path: string) => `${SITE_URL}${path}`;
 
 const offering = (s: ServiceDetailData) => ({

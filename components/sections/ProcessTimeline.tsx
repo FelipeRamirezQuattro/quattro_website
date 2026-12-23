@@ -73,7 +73,7 @@ export default function ProcessTimeline() {
               style={{
                 scaleY: lineProgress,
                 background:
-                  "linear-gradient(to bottom, rgb(23,84,154), rgb(56,189,248))",
+                  "linear-gradient(to bottom, var(--color-primary), var(--color-orange-dark))",
               }}
             />
           </div>
@@ -101,7 +101,7 @@ export default function ProcessTimeline() {
             className="absolute left-6 top-0 bottom-0 w-0.5"
             style={{
               background:
-                "linear-gradient(to bottom, rgba(23,84,154,0.3), rgba(56,189,248,0.3))",
+                "linear-gradient(to bottom, color-mix(in srgb, var(--color-primary) 30%, transparent), color-mix(in srgb, var(--color-orange-dark) 30%, transparent))",
             }}
           />
           {processSteps.map((step) => {
@@ -152,15 +152,15 @@ function TimelineStep({
             boxShadow: useTransform(
               isGlowing,
               [0, 1],
-              ["0 0 0px rgba(56,189,248,0)", "0 0 30px rgba(56,189,248,0.7)"],
+              ["0 0 0 transparent", "0 0 0 transparent"],
             ),
           }}
           className="w-12 h-12 rounded-full flex items-center justify-center border-2 border-pfs-primary bg-pfs-surface-dark transition-all duration-500"
         >
-          <Icon size={20} color="rgb(56,189,248)" />
+          <Icon size={20} color="var(--color-accent)" />
         </motion.div>
         {/* Step number badge */}
-        <div className="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-pfs-accent flex items-center justify-center text-xs font-mono font-bold text-pfs-surface-dark">
+        <div className="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-pfs-orange-dark flex items-center justify-center text-xs font-mono font-bold text-pfs-primary-dark">
           {step.number}
         </div>
       </div>
@@ -218,9 +218,9 @@ function MobileStep({
       {/* Icon node */}
       <div className="relative shrink-0">
         <div className="w-12 h-12 rounded-full bg-pfs-surface-mid border-2 border-pfs-primary flex items-center justify-center">
-          <Icon size={20} color="rgb(56,189,248)" />
+          <Icon size={20} color="var(--color-accent)" />
         </div>
-        <div className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-pfs-accent flex items-center justify-center text-xs font-mono font-bold text-pfs-surface-dark">
+        <div className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-pfs-orange-dark flex items-center justify-center text-xs font-mono font-bold text-pfs-primary-dark">
           {step.number}
         </div>
       </div>

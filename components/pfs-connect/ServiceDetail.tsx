@@ -23,7 +23,7 @@ function CheckList({ items }: { items: string[] }) {
   return (
     <ul className="grid sm:grid-cols-2 gap-3">
       {items.map((i) => (
-        <li key={i} className="flex items-start gap-3 font-body text-slate-600">
+        <li key={i} className="flex items-start gap-3 font-body text-pfs-text-muted">
           <CheckCircle2 size={18} className="text-pfs-primary shrink-0 mt-0.5" aria-hidden="true" />
           <span>{i}</span>
         </li>
@@ -61,7 +61,7 @@ export default function ServiceDetail({ service: s, mode }: Props) {
         </p>
       </header>
 
-      <div className="space-y-4 font-body text-slate-600 leading-relaxed mb-8 max-w-3xl">
+      <div className="space-y-4 font-body text-pfs-text-muted leading-relaxed mb-8 max-w-3xl">
         {s.intro.map((p) => (
           <p key={p}>{p}</p>
         ))}
@@ -84,7 +84,7 @@ export default function ServiceDetail({ service: s, mode }: Props) {
       {s.slug === "migration" && (
         <div className="mb-8">
           <Sub className={subCls}>{s.exampleTitle}</Sub>
-          <p className="font-body text-slate-600 mb-4">{s.example.paragraphs[0]}</p>
+          <p className="font-body text-pfs-text-muted mb-4">{s.example.paragraphs[0]}</p>
           <ResponsiveTable table={migrationPhases} />
         </div>
       )}
@@ -104,7 +104,7 @@ export default function ServiceDetail({ service: s, mode }: Props) {
           </div>
           <div className="mb-8">
             <Sub className={subCls}>{s.includedHeading}</Sub>
-            <ol className="list-decimal pl-6 space-y-2 font-body text-slate-600 marker:font-semibold marker:text-pfs-primary">
+            <ol className="list-decimal pl-6 space-y-2 font-body text-pfs-text-muted marker:font-semibold marker:text-pfs-primary">
               {s.included.map((i) => (
                 <li key={i}>{i}</li>
               ))}
@@ -117,7 +117,7 @@ export default function ServiceDetail({ service: s, mode }: Props) {
       {["software-solutions", "setup-implementation", "ongoing-support"].includes(s.slug) && (
         <div className="mb-8 rounded-2xl bg-white border border-pfs-border-light p-6">
           <Sub className={subCls}>{s.exampleTitle}</Sub>
-          <div className="space-y-3 font-body text-slate-600">
+          <div className="space-y-3 font-body text-pfs-text-muted">
             {s.example.paragraphs.map((p) => (
               <p key={p}>{p}</p>
             ))}
@@ -135,7 +135,7 @@ export default function ServiceDetail({ service: s, mode }: Props) {
       )}
 
       {s.caveat && (
-        <p className="font-body text-sm text-slate-600 border-l-4 border-pfs-primary/40 pl-4 py-1 mb-6">
+        <p className="font-body text-sm text-pfs-text-muted border-l-4 border-pfs-primary/40 pl-4 py-1 mb-6">
           {s.caveat}
         </p>
       )}

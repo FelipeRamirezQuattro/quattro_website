@@ -30,7 +30,7 @@ export const team: TeamMember[] = [
     role: "IT Support",
     bio: "Adam's diverse experience working with various demographics, age groups, and technology skill levels has honed his ability to communicate technical concepts clearly and effectively.",
     initials: "AM",
-    color: "from-sky-600 to-pfs-primary",
+    color: "from-pfs-primary-light to-pfs-primary",
     image: "/team/adam.jpg",
   },
   {
@@ -38,7 +38,7 @@ export const team: TeamMember[] = [
     role: "Marketing Manager",
     bio: "Emma, a graduate with a degree in education, transitioned from teaching to pursue a position at PFS Connect where she could apply her communication skills and creative energy to connect with clients.",
     initials: "EM",
-    color: "from-indigo-500 to-pfs-primary",
+    color: "from-pfs-orange-dark to-pfs-primary",
     image: "/team/Emma.jpg",
   },
 ];

@@ -41,7 +41,7 @@ export default function TestimonialsCarousel() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -40 }}
               transition={{ duration: 0.4 }}
-              className="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-gray-100"
+              className="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-pfs-border-light"
             >
               {/* Quote mark */}
               <div className="text-pfs-primary mb-6">
@@ -55,14 +55,14 @@ export default function TestimonialsCarousel() {
                     <Star
                       key={i}
                       size={18}
-                      fill="rgb(251,191,36)"
-                      color="rgb(251,191,36)"
+                      fill="var(--color-orange-text)"
+                      color="var(--color-orange-text)"
                     />
                   ),
                 )}
               </div>
 
-              <blockquote className="font-body text-gray-600 text-lg leading-relaxed mb-8 italic">
+              <blockquote className="font-body text-pfs-text-muted text-lg leading-relaxed mb-8 italic">
                 &ldquo;{testimonials[current].text}&rdquo;
               </blockquote>
 
@@ -82,7 +82,7 @@ export default function TestimonialsCarousel() {
             <div className="flex items-center justify-center gap-4 mt-6">
               <button
                 onClick={prev}
-                className="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 hover:text-pfs-primary hover:border-pfs-primary transition-colors"
+                className="w-10 h-10 rounded-full border border-pfs-border-light flex items-center justify-center text-pfs-text-muted/70 hover:text-pfs-primary hover:border-pfs-primary transition-colors"
                 aria-label="Previous testimonial"
               >
                 <ChevronLeft size={18} />
@@ -93,7 +93,7 @@ export default function TestimonialsCarousel() {
                     key={i}
                     onClick={() => setCurrent(i)}
                     className={`w-2 h-2 rounded-full transition-all ${
-                      i === current ? "bg-pfs-primary w-6" : "bg-gray-300"
+                      i === current ? "bg-pfs-primary w-6" : "bg-pfs-border-light"
                     }`}
                     aria-label={`Testimonial ${i + 1}`}
                   />
@@ -101,7 +101,7 @@ export default function TestimonialsCarousel() {
               </div>
               <button
                 onClick={next}
-                className="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 hover:text-pfs-primary hover:border-pfs-primary transition-colors"
+                className="w-10 h-10 rounded-full border border-pfs-border-light flex items-center justify-center text-pfs-text-muted/70 hover:text-pfs-primary hover:border-pfs-primary transition-colors"
                 aria-label="Next testimonial"
               >
                 <ChevronRight size={18} />

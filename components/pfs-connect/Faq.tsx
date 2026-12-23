@@ -18,7 +18,7 @@ export default function Faq({ items = allFaq }: { items?: { q: string; a: string
               +
             </span>
           </summary>
-          <p className="px-5 pb-5 font-body text-slate-600 leading-relaxed">{a}</p>
+          <p className="px-5 pb-5 font-body text-pfs-text-muted leading-relaxed">{a}</p>
         </details>
       ))}
     </div>

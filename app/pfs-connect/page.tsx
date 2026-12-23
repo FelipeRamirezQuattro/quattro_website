@@ -44,7 +44,7 @@ export const metadata: Metadata = {
 };
 
 const h2 = "font-display font-bold text-3xl sm:text-4xl text-pfs-text-dark";
-const lead = "font-body text-lg text-slate-600 max-w-2xl mt-3 leading-relaxed";
+const lead = "font-body text-lg text-pfs-text-muted max-w-2xl mt-3 leading-relaxed";
 const wrap = "max-w-6xl mx-auto px-4 sm:px-6 lg:px-8";
 const more =
   "inline-flex items-center gap-1.5 font-body font-semibold text-pfs-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-pfs-primary";
@@ -82,7 +82,7 @@ export default function PfsConnectPage() {
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pfs-primary text-white font-body font-semibold hover:bg-pfs-primary-light transition-colors pc-motion focus-visible:outline focus-visible:outline-2 focus-visible:outline-pfs-accent focus-visible:outline-offset-2"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pfs-primary text-white font-body font-semibold hover:bg-pfs-primary-dark transition-colors pc-motion focus-visible:outline focus-visible:outline-2 focus-visible:outline-pfs-accent focus-visible:outline-offset-2"
               >
                 {hero.cta} <ArrowRight size={16} aria-hidden="true" />
               </Link>
@@ -120,7 +120,7 @@ export default function PfsConnectPage() {
             {whatWeDo.map((w) => (
               <li key={w.title} className="rounded-2xl bg-white border border-pfs-border-light p-5">
                 <p className="font-display font-bold text-pfs-text-dark">{w.title}</p>
-                <p className="font-body text-slate-600 text-sm mt-2 leading-relaxed">{w.body}</p>
+                <p className="font-body text-pfs-text-muted text-sm mt-2 leading-relaxed">{w.body}</p>
               </li>
             ))}
           </ul>
@@ -182,7 +182,7 @@ export default function PfsConnectPage() {
                   <span className="sr-only">Step {s.n}: </span>
                   {s.title}
                 </p>
-                <p className="font-body text-slate-600 text-sm mt-1">{s.summary}</p>
+                <p className="font-body text-pfs-text-muted text-sm mt-1">{s.summary}</p>
               </li>
             ))}
           </ol>

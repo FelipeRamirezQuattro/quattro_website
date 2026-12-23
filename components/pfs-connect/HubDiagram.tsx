@@ -19,8 +19,8 @@ export default function HubDiagram({ className = "" }: { className?: string }) {
     >
       <defs>
         <radialGradient id="pc-hub-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="rgb(56,189,248)" stopOpacity="0.35" />
-          <stop offset="100%" stopColor="rgb(23,84,154)" stopOpacity="0" />
+          <stop offset="0%" stopColor="var(--color-accent)" stopOpacity="0.28" />
+          <stop offset="100%" stopColor="var(--color-primary)" stopOpacity="0" />
         </radialGradient>
       </defs>
       <circle cx="200" cy="160" r="120" fill="url(#pc-hub-glow)" />
@@ -31,7 +31,7 @@ export default function HubDiagram({ className = "" }: { className?: string }) {
           y1="160"
           x2={n.x}
           y2={n.y}
-          stroke="rgb(56,189,248)"
+          stroke="var(--color-accent)"
           strokeOpacity="0.6"
           strokeWidth="1.5"
           className="pc-link"
@@ -43,8 +43,8 @@ export default function HubDiagram({ className = "" }: { className?: string }) {
             cx={n.x}
             cy={n.y}
             r="22"
-            fill="rgb(12,22,45)"
-            stroke="rgb(56,189,248)"
+            fill="var(--color-surface-mid)"
+            stroke="var(--color-accent)"
             strokeWidth="1.5"
             className="pc-node"
             style={{ animationDelay: `${i * 0.5}s` }}
@@ -54,18 +54,18 @@ export default function HubDiagram({ className = "" }: { className?: string }) {
             y={n.y + 40 * (n.y > 160 ? 1 : -1) + (n.y > 160 ? 0 : 8)}
             textAnchor="middle"
             fontSize="11"
-            fill="rgb(148,172,209)"
+            fill="var(--color-text-secondary)"
             fontFamily="var(--font-dm-sans), sans-serif"
           >
             {n.label}
           </text>
         </g>
       ))}
-      <circle cx="200" cy="160" r="38" fill="rgb(23,84,154)" stroke="rgb(99,210,255)" strokeWidth="2" />
-      <text x="200" y="157" textAnchor="middle" fontSize="12" fontWeight="700" fill="#fff" fontFamily="var(--font-syne), sans-serif">
+      <circle cx="200" cy="160" r="38" fill="var(--color-primary)" stroke="var(--color-orange-dark)" strokeWidth="2" />
+      <text x="200" y="157" textAnchor="middle" fontSize="12" fontWeight="700" fill="var(--color-text-primary)" fontFamily="var(--font-syne), sans-serif">
         PFS
       </text>
-      <text x="200" y="172" textAnchor="middle" fontSize="11" fontWeight="700" fill="#fff" fontFamily="var(--font-syne), sans-serif">
+      <text x="200" y="172" textAnchor="middle" fontSize="11" fontWeight="700" fill="var(--color-text-primary)" fontFamily="var(--font-syne), sans-serif">
         Connect
       </text>
     </svg>

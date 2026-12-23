@@ -18,7 +18,7 @@ export default function HeroSection() {
         className="absolute top-20 left-10 w-64 h-64 rounded-full opacity-10 pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle, rgb(23,84,154), transparent 70%)",
+            "radial-gradient(circle, var(--color-primary), transparent 70%)",
         }}
         animate={{ y: [0, -30, 0], x: [0, 15, 0] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
@@ -27,7 +27,7 @@ export default function HeroSection() {
         className="absolute bottom-32 right-16 w-80 h-80 rounded-full opacity-10 pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle, rgb(56,189,248), transparent 70%)",
+            "radial-gradient(circle, var(--color-orange-dark), transparent 70%)",
         }}
         animate={{ y: [0, 25, 0], x: [0, -20, 0] }}
         transition={{
@@ -41,7 +41,7 @@ export default function HeroSection() {
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full opacity-5 pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle, rgb(23,84,154), transparent 70%)",
+            "radial-gradient(circle, var(--color-primary), transparent 70%)",
         }}
         animate={{ scale: [1, 1.1, 1] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
@@ -101,7 +101,7 @@ export default function HeroSection() {
         >
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 bg-pfs-primary hover:bg-pfs-primary-light text-white font-display font-semibold text-base sm:text-lg rounded-xl transition-all duration-200 shadow-[0_0_30px_rgba(23,84,154,0.5)] hover:shadow-[0_0_50px_rgba(23,84,154,0.7)]"
+            className="inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 bg-pfs-primary hover:bg-pfs-primary-dark text-white font-display font-semibold text-base sm:text-lg rounded-xl transition-all duration-200 shadow-lg"
           >
             Start Your Project <ArrowRight size={18} />
           </Link>

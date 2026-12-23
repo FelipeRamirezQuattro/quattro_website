@@ -36,9 +36,9 @@ interface Props {
 }
 
 const inputStyle: React.CSSProperties = {
-  background: "rgb(8, 15, 30)",
-  border: "1px solid rgba(23, 84, 154, 0.4)",
-  color: "rgb(220, 232, 248)",
+  background: "var(--color-surface-dark)",
+  border: "1px solid var(--color-border-dark)",
+  color: "var(--color-text-primary)",
   fontFamily: "DM Sans, sans-serif",
   transition: "border-color 0.15s, box-shadow 0.15s",
 };
@@ -48,8 +48,8 @@ function focusStyle(
     HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
   >,
 ) {
-  e.target.style.borderColor = "rgb(56, 189, 248)";
-  e.target.style.boxShadow = "0 0 0 3px rgba(56, 189, 248, 0.1)";
+  e.target.style.borderColor = "var(--color-accent)";
+  e.target.style.boxShadow = "0 0 0 3px color-mix(in srgb, var(--color-accent) 16%, transparent)";
 }
 
 function blurStyle(
@@ -57,7 +57,7 @@ function blurStyle(
     HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
   >,
 ) {
-  e.target.style.borderColor = "rgba(23, 84, 154, 0.4)";
+  e.target.style.borderColor = "var(--color-border-dark)";
   e.target.style.boxShadow = "none";
 }
 
@@ -107,14 +107,14 @@ export default function ChatContactForm({
       transition={{ delay: 0.35, duration: 0.4 }}
       className="mt-3 rounded-xl p-3"
       style={{
-        background: "rgb(8, 15, 30)",
-        border: "1px solid rgba(23, 84, 154, 0.3)",
+        background: "var(--color-surface-dark)",
+        border: "1px solid var(--color-border-dark)",
       }}
     >
       <p
         className="text-xs font-semibold mb-3 uppercase tracking-wider"
         style={{
-          color: "rgb(56, 189, 248)",
+          color: "var(--color-accent)",
           fontFamily: "JetBrains Mono, monospace",
         }}
       >
@@ -132,7 +132,7 @@ export default function ChatContactForm({
             onBlur={blurStyle}
           />
           {errors.name && (
-            <p className="text-xs mt-1" style={{ color: "rgb(239, 68, 68)" }}>
+            <p className="text-xs mt-1" style={{ color: "var(--color-error-dark)" }}>
               {errors.name.message}
             </p>
           )}
@@ -149,7 +149,7 @@ export default function ChatContactForm({
             onBlur={blurStyle}
           />
           {errors.email && (
-            <p className="text-xs mt-1" style={{ color: "rgb(239, 68, 68)" }}>
+            <p className="text-xs mt-1" style={{ color: "var(--color-error-dark)" }}>
               {errors.email.message}
             </p>
           )}
@@ -183,14 +183,14 @@ export default function ChatContactForm({
             onFocus={focusStyle}
             onBlur={blurStyle}
           >
-            <option value="" disabled style={{ background: "rgb(8, 15, 30)" }}>
+            <option value="" disabled style={{ background: "var(--color-surface-dark)" }}>
               Service interested in...
             </option>
             {SERVICE_OPTIONS.map((opt) => (
               <option
                 key={opt}
                 value={opt}
-                style={{ background: "rgb(12, 22, 45)" }}
+                style={{ background: "var(--color-surface-mid)" }}
               >
                 {opt}
               </option>
@@ -209,7 +209,7 @@ export default function ChatContactForm({
             onBlur={blurStyle as React.FocusEventHandler<HTMLTextAreaElement>}
           />
           {errors.message && (
-            <p className="text-xs mt-1" style={{ color: "rgb(239, 68, 68)" }}>
+            <p className="text-xs mt-1" style={{ color: "var(--color-error-dark)" }}>
               {errors.message.message}
             </p>
           )}
@@ -219,9 +219,9 @@ export default function ChatContactForm({
           <p
             className="text-xs px-2 py-1.5 rounded-lg"
             style={{
-              background: "rgba(239, 68, 68, 0.1)",
-              color: "rgb(239, 68, 68)",
-              border: "1px solid rgba(239, 68, 68, 0.3)",
+              background: "color-mix(in srgb, var(--color-red-dark) 10%, transparent)",
+              color: "var(--color-error-dark)",
+              border: "1px solid color-mix(in srgb, var(--color-red-dark) 30%, transparent)",
             }}
           >
             {error}
@@ -236,8 +236,8 @@ export default function ChatContactForm({
           className="w-full py-2.5 rounded-lg text-sm font-semibold transition-all"
           style={{
             background: loading
-              ? "rgba(23, 84, 154, 0.5)"
-              : "linear-gradient(135deg, rgb(23, 84, 154), rgb(41, 112, 196))",
+              ? "color-mix(in srgb, var(--color-primary) 50%, transparent)"
+              : "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))",
             color: "white",
             fontFamily: "DM Sans, sans-serif",
             cursor: loading ? "not-allowed" : "pointer",
@@ -274,7 +274,7 @@ export default function ChatContactForm({
 
         <p
           className="text-center text-xs"
-          style={{ color: "rgba(148, 172, 209, 0.5)" }}
+          style={{ color: "color-mix(in srgb, var(--color-text-secondary) 50%, transparent)" }}
         >
           We reply within 1 business day. No spam, ever.
         </p>

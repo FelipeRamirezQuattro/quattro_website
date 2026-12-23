@@ -36,7 +36,7 @@ export default function PfsConnectFeature() {
           </ul>
           <Link
             href={PFS_PATH}
-            className="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pfs-primary text-white font-body font-semibold hover:bg-pfs-primary-light transition-colors"
+            className="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pfs-primary text-white font-body font-semibold hover:bg-pfs-primary-dark transition-colors"
           >
             Explore PFS Connect <ArrowRight size={16} aria-hidden="true" />
           </Link>

@@ -17,35 +17,35 @@ const steps = [
     id: 1,
     icon: Search,
     label: "Discovery",
-    color: "#17549A",
+    color: "var(--color-primary)",
     desc: "Define goals, users & requirements",
   },
   {
     id: 2,
     icon: PenTool,
     label: "Design",
-    color: "#2970C4",
+    color: "var(--color-accent)",
     desc: "Prototype, iterate, confirm vision",
   },
   {
     id: 3,
     icon: Code2,
     label: "Build",
-    color: "#38BDF8",
+    color: "var(--color-orange-dark)",
     desc: "Agile sprints, clean code, reviews",
   },
   {
     id: 4,
     icon: TestTube2,
     label: "Test",
-    color: "#2970C4",
+    color: "var(--color-accent)",
     desc: "QA, UAT, bug-free launch prep",
   },
   {
     id: 5,
     icon: Rocket,
     label: "Launch",
-    color: "#17549A",
+    color: "var(--color-primary)",
     desc: "Go live, monitor, support & grow",
   },
 ];
@@ -90,7 +90,8 @@ export default function WorkflowDiagram() {
           >
             <motion.path
               d="M 5 4 L 95 4"
-              stroke="rgba(56,189,248,0.4)"
+              stroke="var(--color-accent)"
+              strokeOpacity="0.4"
               strokeWidth="0.5"
               strokeDasharray="1 2"
               fill="none"
@@ -120,12 +121,12 @@ export default function WorkflowDiagram() {
                   transition={{ delay: 0.3 + i * 0.2, duration: 0.4 }}
                   className="relative w-16 h-16 rounded-full flex items-center justify-center mb-4 z-10 glow-pulse"
                   style={{
-                    background: `linear-gradient(135deg, ${step.color}, rgba(8,15,30,1))`,
+                    background: `linear-gradient(135deg, ${step.color}, var(--color-surface-dark))`,
                     border: `2px solid ${step.color}`,
                     boxShadow: `0 0 20px ${step.color}40`,
                   }}
                 >
-                  <step.icon size={24} color="#fff" />
+                  <step.icon size={24} color="var(--color-text-primary)" />
                   {/* Connector arrow */}
                   {i < steps.length - 1 && (
                     <div className="absolute -right-[calc(50%+18px)] top-1/2 -translate-y-1/2 text-pfs-accent/40">
@@ -161,11 +162,11 @@ export default function WorkflowDiagram() {
               <div
                 className="w-12 h-12 rounded-full flex-shrink-0 flex items-center justify-center"
                 style={{
-                  background: `linear-gradient(135deg, ${step.color}, rgba(8,15,30,1))`,
+                  background: `linear-gradient(135deg, ${step.color}, var(--color-surface-dark))`,
                   border: `2px solid ${step.color}`,
                 }}
               >
-                <step.icon size={20} color="#fff" />
+                <step.icon size={20} color="var(--color-text-primary)" />
               </div>
               <div>
                 <div className="font-mono text-pfs-accent text-xs mb-1">

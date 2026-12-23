@@ -19,9 +19,9 @@ export default function Stepper() {
                 {s.title}
               </h3>
               <p className="font-body font-medium text-pfs-primary mt-1">{s.summary}</p>
-              <p className="font-body text-slate-600 mt-2">{s.body}</p>
+              <p className="font-body text-pfs-text-muted mt-2">{s.body}</p>
               {s.list.length > 0 && (
-                <ul className="mt-2 list-disc pl-5 text-slate-600 font-body space-y-1">
+                <ul className="mt-2 list-disc pl-5 text-pfs-text-muted font-body space-y-1">
                   {s.list.map((i) => (
                     <li key={i}>{i}</li>
                   ))}

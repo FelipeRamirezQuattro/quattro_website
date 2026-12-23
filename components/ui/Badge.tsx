@@ -6,10 +6,10 @@ interface BadgeProps {
 
 const variants = {
   default:
-    "bg-pfs-primary/20 text-pfs-accent border border-pfs-primary/30",
+    "bg-pfs-primary/10 text-pfs-text-secondary border border-pfs-primary/30",
   accent:
-    "bg-pfs-accent/15 text-pfs-accent border border-pfs-accent/30",
-  success: "bg-green-500/15 text-green-400 border border-green-500/30",
+    "bg-pfs-orange/15 text-pfs-orange-dark border border-pfs-orange/30",
+  success: "bg-pfs-success/15 text-pfs-success-dark border border-pfs-success-dark/30",
   outline:
     "bg-transparent text-pfs-text-secondary border border-pfs-border-dark",
 };

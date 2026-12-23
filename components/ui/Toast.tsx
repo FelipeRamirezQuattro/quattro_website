@@ -24,16 +24,16 @@ export default function Toast({ message, type, onDismiss }: ToastProps) {
           px-5 py-4 rounded-2xl shadow-2xl max-w-sm
           ${
             isSuccess
-              ? "bg-green-900/90 border border-green-500/30 text-green-100"
-              : "bg-red-900/90 border border-red-500/30 text-red-100"
+              ? "bg-pfs-surface-mid/95 border border-pfs-success-dark/30 text-pfs-success-dark"
+              : "bg-pfs-surface-mid/95 border border-pfs-red-dark/30 text-pfs-error-dark"
           }
         `}
         style={{ backdropFilter: "blur(12px)" }}
       >
         {isSuccess ? (
-          <CheckCircle size={20} className="text-green-400 shrink-0" />
+          <CheckCircle size={20} className="text-pfs-success-dark shrink-0" />
         ) : (
-          <XCircle size={20} className="text-red-400 shrink-0" />
+          <XCircle size={20} className="text-pfs-error-dark shrink-0" />
         )}
         <p className="text-sm font-body">{message}</p>
         <button

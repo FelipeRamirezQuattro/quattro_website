@@ -136,7 +136,7 @@ export default function AISolutionsPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection className="text-center mb-10 sm:mb-14">
             <AnimatedItem>
-              <p className="font-mono text-pfs-primary text-xs sm:text-sm tracking-widest uppercase mb-3">
+              <p className="font-mono text-pfs-accent text-xs sm:text-sm tracking-widest uppercase mb-3">
                 Capabilities
               </p>
             </AnimatedItem>

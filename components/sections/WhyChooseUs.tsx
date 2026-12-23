@@ -8,25 +8,25 @@ const features = [
     Icon: Handshake,
     title: "Strong, Authentic Partnerships",
     body: "Stay informed at every step. We believe in transparent communication to build trust and foster healthy partnerships. Our support team will be with you before, during, and after our services.",
-    color: "#17549A",
+    color: "var(--color-primary)",
   },
   {
     Icon: DollarSign,
     title: "Cost-Effective",
     body: "We offer competitive pricing models that provide excellent value for your investment. Never worry about hidden costs — full transparency always.",
-    color: "#22C55E",
+    color: "var(--color-success)",
   },
   {
     Icon: Zap,
     title: "Innovative & Scalable",
     body: "Whether you're a startup or an enterprise, our team delivers scalable solutions for your evolving needs. We research modern technologies to create unique solutions.",
-    color: "#38BDF8",
+    color: "var(--color-orange-text)",
   },
   {
     Icon: Shield,
     title: "Secure by Default",
     body: "Our apps are protected by firewalls, tokens, and unique session IDs. We use modern encryption methods to protect personal data at every layer.",
-    color: "#2970C4",
+    color: "var(--color-primary)",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function WhyChooseUs() {
         >
           {features.map(({ Icon, title, body, color }) => (
             <AnimatedItem key={title}>
-              <div className="flex gap-4 sm:gap-5 p-6 sm:p-8 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+              <div className="flex gap-4 sm:gap-5 p-6 sm:p-8 bg-white rounded-2xl border border-pfs-border-light shadow-sm hover:shadow-md transition-shadow">
                 {/* Left color bar + icon */}
                 <div className="flex flex-col items-center">
                   <div
@@ -71,7 +71,7 @@ export default function WhyChooseUs() {
                   <h3 className="font-display font-bold text-lg text-pfs-text-dark mb-2">
                     {title}
                   </h3>
-                  <p className="font-body text-sm text-gray-500 leading-relaxed">
+                  <p className="font-body text-sm text-pfs-text-muted leading-relaxed">
                     {body}
                   </p>
                 </div>

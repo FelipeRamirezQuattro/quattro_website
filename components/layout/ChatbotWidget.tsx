@@ -134,18 +134,18 @@ export default function ChatbotWidget() {
             </div>
 
             {status === "success" && (
-              <p className="text-pfs-success text-xs">
+              <p className="text-pfs-success-dark text-xs">
                 Message sent successfully. We will contact you soon.
               </p>
             )}
             {status === "error" && (
-              <p className="text-pfs-error text-xs">{errorMessage}</p>
+              <p className="text-pfs-error-dark text-xs">{errorMessage}</p>
             )}
 
             <button
               type="submit"
               disabled={status === "loading"}
-              className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-pfs-primary hover:bg-pfs-primary-light text-white rounded-lg text-sm font-medium transition-colors disabled:opacity-60"
+              className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-pfs-primary hover:bg-pfs-primary-dark text-white rounded-lg text-sm font-medium transition-colors disabled:opacity-60"
             >
               {status === "loading" ? "Sending..." : "Send Message"}
               <Send size={15} />
@@ -158,7 +158,7 @@ export default function ChatbotWidget() {
         onClick={() => setOpen((prev) => !prev)}
         type="button"
         aria-label="Open contact chatbot"
-        className="h-12 w-12 sm:h-14 sm:w-14 rounded-full bg-pfs-primary hover:bg-pfs-primary-light text-white shadow-[0_8px_30px_rgba(23,84,154,0.45)] flex items-center justify-center transition-transform hover:scale-[1.03]"
+        className="h-12 w-12 sm:h-14 sm:w-14 rounded-full bg-pfs-primary hover:bg-pfs-primary-dark text-white shadow-lg flex items-center justify-center transition-transform hover:scale-[1.03]"
       >
         <MessageSquare size={22} />
       </button>

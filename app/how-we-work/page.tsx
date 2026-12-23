@@ -172,7 +172,7 @@ export default function HowWeWorkPage() {
                   <h3 className="font-display font-bold text-pfs-text-dark mb-2">
                     {p.title}
                   </h3>
-                  <p className="font-body text-slate-500 text-sm leading-relaxed">
+                  <p className="font-body text-pfs-text-muted text-sm leading-relaxed">
                     {p.desc}
                   </p>
                 </div>
@@ -197,7 +197,7 @@ export default function HowWeWorkPage() {
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-pfs-border-dark
                            bg-pfs-surface-dark text-pfs-text-secondary font-mono text-sm shrink-0"
               >
-                <span className="w-1.5 h-1.5 rounded-full bg-pfs-accent" />
+                <span className="w-1.5 h-1.5 rounded-full bg-pfs-orange-dark" />
                 {tech}
               </span>
             ))}

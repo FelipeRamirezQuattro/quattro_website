@@ -10,8 +10,13 @@ import {
   PlayCircle,
   Users,
   ArrowRight,
+  Building2,
+  Camera,
+  Mail,
 } from "lucide-react";
 import { navItems } from "@/data/nav";
+import { pfs, quattro } from "@/data/contact";
+import BrandLogo from "@/components/layout/BrandLogo";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -55,13 +60,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Col 1 — Brand */}
           <div>
-            <Link href="/" className="flex items-center gap-1 mb-4">
-              <span className="font-display font-bold text-xl text-white">
-                PFS
-              </span>
-              <span className="font-body font-light text-sm text-pfs-text-secondary tracking-widest uppercase ml-1">
-                CONNECT
-              </span>
+            <Link href="/" className="inline-flex mb-4" aria-label="PFS Connect home">
+              <BrandLogo />
             </Link>
             <p className="text-pfs-text-secondary text-sm leading-relaxed mb-6">
               Turning your ideas into powerful custom software solutions that
@@ -70,19 +70,29 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               {[
                 {
-                  href: "https://www.facebook.com/quattroapps",
+                  href: quattro.facebook,
                   Icon: MessageCircle,
-                  label: "Facebook",
+                  label: "Quattro Software on Facebook",
                 },
                 {
-                  href: "https://www.youtube.com/@QuattroSoftware",
+                  href: quattro.youtube,
                   Icon: PlayCircle,
-                  label: "YouTube",
+                  label: "Quattro Software on YouTube",
                 },
                 {
-                  href: "https://www.linkedin.com/company/quattro-apps/",
+                  href: quattro.linkedin,
                   Icon: Users,
-                  label: "LinkedIn",
+                  label: "Quattro Software on LinkedIn",
+                },
+                {
+                  href: pfs.linkedin,
+                  Icon: Building2,
+                  label: "Paige Financial Services on LinkedIn",
+                },
+                {
+                  href: pfs.instagram,
+                  Icon: Camera,
+                  label: "Paige Financial Services on Instagram",
                 },
               ].map(({ href, Icon, label }) => (
                 <a
@@ -97,7 +107,7 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-            <p className="text-pfs-text-secondary text-xs mt-6 opacity-60">
+            <p className="text-pfs-text-secondary text-xs mt-6 opacity-80">
               © {new Date().getFullYear()} PFS Connect. All rights
               reserved.
             </p>
@@ -155,14 +165,31 @@ export default function Footer() {
               Contact
             </h4>
             <div className="space-y-3 mb-8">
+              {pfs.phones.slice(0, 2).map((ph) => (
+                <a
+                  key={ph.tel}
+                  href={`tel:${ph.tel}`}
+                  className="flex items-center gap-2 text-pfs-text-secondary text-sm hover:text-pfs-accent transition-colors"
+                >
+                  <Phone size={14} /> {ph.display}
+                  <span className="opacity-80">· {ph.label}</span>
+                </a>
+              ))}
               <a
-                href="tel:+14323634009"
+                href={`tel:${quattro.phone.tel}`}
                 className="flex items-center gap-2 text-pfs-text-secondary text-sm hover:text-pfs-accent transition-colors"
               >
-                <Phone size={14} /> (432) 363-4009
+                <Phone size={14} /> {quattro.phone.display}
+                <span className="opacity-80">· {quattro.phone.label}</span>
               </a>
               <a
-                href="https://support.quattroapps.app/"
+                href={`mailto:${pfs.email}`}
+                className="flex items-center gap-2 text-pfs-text-secondary text-sm hover:text-pfs-accent transition-colors"
+              >
+                <Mail size={14} /> {pfs.email}
+              </a>
+              <a
+                href={quattro.support}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-pfs-text-secondary text-sm hover:text-pfs-accent transition-colors"
@@ -178,7 +205,7 @@ export default function Footer() {
               Stay ahead of the tech curve. No spam, ever.
             </p>
             {status === "success" ? (
-              <p className="text-pfs-success text-sm">{message}</p>
+              <p className="text-pfs-success-dark text-sm">{message}</p>
             ) : (
               <form onSubmit={handleSubscribe} className="flex gap-2">
                 <input
@@ -193,14 +220,14 @@ export default function Footer() {
                   type="submit"
                   disabled={status === "loading"}
                   aria-label="Subscribe"
-                  className="px-3 py-2 bg-pfs-primary hover:bg-pfs-primary-light text-white rounded-lg transition-colors disabled:opacity-60 shrink-0"
+                  className="px-3 py-2 bg-pfs-primary hover:bg-pfs-primary-dark text-white rounded-lg transition-colors disabled:opacity-60 shrink-0"
                 >
                   <ArrowRight size={16} />
                 </button>
               </form>
             )}
             {status === "error" && (
-              <p className="text-pfs-error text-xs mt-2">{message}</p>
+              <p className="text-pfs-error-dark text-xs mt-2">{message}</p>
             )}
           </div>
         </div>
@@ -208,7 +235,7 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-pfs-border-dark">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-pfs-text-secondary/60">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-pfs-text-secondary/80">
           <span>
             © {new Date().getFullYear()} PFS Connect. All rights reserved.
           </span>

@@ -92,7 +92,7 @@ export default function BlogTeaser() {
                         {post.excerpt}
                       </p>
                       {post.published_at && (
-                        <div className="flex items-center gap-1.5 text-xs text-pfs-text-secondary/60">
+                        <div className="flex items-center gap-1.5 text-xs text-pfs-text-secondary/80">
                           <Calendar size={12} />
                           {formatDate(post.published_at)}
                         </div>

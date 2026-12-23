@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Syne, DM_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site";
 import TopBar from "@/components/layout/TopBar";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
     title: "PFS Connect — Custom Software Development",
     description:
       "Custom software development, QuickBooks integrations, and modern web design.",
-    url: "https://quattrosoftware.online",
+    url: SITE_URL,
   },
   twitter: {
     card: "summary_large_image",
@@ -55,7 +56,7 @@ export const metadata: Metadata = {
     description:
       "Custom software development, QuickBooks integrations, and modern web design.",
   },
-  metadataBase: new URL("https://quattrosoftware.online"),
+  metadataBase: new URL(SITE_URL),
 };
 
 export default function RootLayout({

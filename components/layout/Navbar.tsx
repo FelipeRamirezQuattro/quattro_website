@@ -6,6 +6,7 @@ import { useState, useEffect, useRef } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { navItems } from "@/data/nav";
+import BrandLogo from "@/components/layout/BrandLogo";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -59,7 +60,7 @@ export default function Navbar() {
             : ""
         }`}
         style={{
-          background: "rgba(8,15,30,0.92)",
+          background: "color-mix(in srgb, var(--color-surface-dark) 94%, transparent)",
           backdropFilter: "blur(12px)",
           WebkitBackdropFilter: "blur(12px)",
         }}
@@ -67,13 +68,8 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-1 shrink-0">
-              <span className="font-display font-bold text-xl text-white tracking-tight">
-                PFS
-              </span>
-              <span className="font-body font-light text-sm text-pfs-text-secondary mt-0.5 tracking-widest uppercase">
-                CONNECT
-              </span>
+            <Link href="/" className="flex shrink-0" aria-label="PFS Connect home">
+              <BrandLogo compactOnMobile priority />
             </Link>
 
             {/* Desktop nav */}
@@ -115,9 +111,9 @@ export default function Navbar() {
                             transition={{ duration: 0.18 }}
                             className="absolute top-full left-0 mt-1 w-72 rounded-xl overflow-hidden shadow-2xl"
                             style={{
-                              background: "rgba(12,22,45,0.97)",
+                              background: "color-mix(in srgb, var(--color-surface-mid) 97%, transparent)",
                               backdropFilter: "blur(16px)",
-                              border: "1px solid rgba(23,84,154,0.3)",
+                              border: "1px solid var(--color-border-dark)",
                             }}
                           >
                             {item.children.map((child, i) => (
@@ -159,7 +155,7 @@ export default function Navbar() {
                       {isActive(item.href) && (
                         <motion.div
                           layoutId="nav-underline"
-                          className="absolute bottom-0 left-3 right-3 h-0.5 bg-pfs-accent rounded-full"
+                          className="absolute bottom-0 left-3 right-3 h-0.5 bg-pfs-orange-dark rounded-full"
                         />
                       )}
                     </Link>
@@ -169,7 +165,7 @@ export default function Navbar() {
 
               <Link
                 href="/contact"
-                className="ml-2 px-4 py-2 text-sm font-body font-medium bg-pfs-primary hover:bg-pfs-primary-light text-white rounded-lg transition-colors"
+                className="ml-2 px-4 py-2 text-sm font-body font-medium bg-pfs-primary hover:bg-pfs-primary-dark text-white rounded-lg transition-colors"
               >
                 Get Started
               </Link>
@@ -197,7 +193,7 @@ export default function Navbar() {
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
             className="fixed inset-0 z-40 md:hidden flex flex-col"
             style={{
-              background: "rgba(8,15,30,0.98)",
+              background: "color-mix(in srgb, var(--color-surface-dark) 98%, transparent)",
               backdropFilter: "blur(20px)",
             }}
           >
@@ -262,7 +258,7 @@ export default function Navbar() {
               >
                 <Link
                   href="/contact"
-                  className="inline-block px-8 py-3 bg-pfs-primary hover:bg-pfs-primary-light text-white font-display font-bold text-lg rounded-xl transition-colors"
+                  className="inline-block px-8 py-3 bg-pfs-primary hover:bg-pfs-primary-dark text-white font-display font-bold text-lg rounded-xl transition-colors"
                 >
                   Get Started →
                 </Link>

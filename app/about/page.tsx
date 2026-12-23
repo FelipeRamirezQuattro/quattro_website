@@ -45,7 +45,7 @@ export default function AboutPage() {
                     className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full"
                     style={{
                       background:
-                        "linear-gradient(to right, rgb(23,84,154), rgb(56,189,248))",
+                        "linear-gradient(to right, var(--color-primary-light), var(--color-orange-dark))",
                     }}
                   />
                 </span>{" "}
@@ -129,7 +129,7 @@ export default function AboutPage() {
               </h2>
             </AnimatedItem>
             <AnimatedItem>
-              <p className="font-body text-slate-500 max-w-xl mx-auto">
+              <p className="font-body text-pfs-text-muted max-w-xl mx-auto">
                 These values are not aspirations — they are the standard we hold
                 ourselves to every day.
               </p>
@@ -157,7 +157,7 @@ export default function AboutPage() {
                     <h3 className="font-display font-bold text-lg text-pfs-text-dark mb-2">
                       {v.title}
                     </h3>
-                    <p className="font-body text-slate-500 text-sm leading-relaxed">
+                    <p className="font-body text-pfs-text-muted text-sm leading-relaxed">
                       {v.description}
                     </p>
                   </div>

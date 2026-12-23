@@ -178,13 +178,13 @@ export default function ServicePageContent({ service, Icon, source, callout }: P
                                     bg-gradient-to-r from-pfs-primary/40 to-transparent z-10"
                     />
                   )}
-                  <span className="font-mono font-bold text-4xl text-pfs-primary/20 block mb-4">
+                  <span className="font-mono font-bold text-4xl text-pfs-primary/70 block mb-4">
                     {step.step}
                   </span>
                   <h3 className="font-display font-bold text-xl text-pfs-text-dark mb-3">
                     {step.title}
                   </h3>
-                  <p className="font-body text-slate-500 leading-relaxed text-sm">
+                  <p className="font-body text-pfs-text-muted leading-relaxed text-sm">
                     {step.desc}
                   </p>
                 </div>

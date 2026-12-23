@@ -92,7 +92,7 @@ export function useChatSession() {
       const errorMessage: ChatMessage = {
         id: uuidv4(),
         role: "assistant",
-        content: `Sorry, I'm having trouble connecting right now. Please reach us directly:\n\n📞 **+1 (432) 363-4009**\n\n🌐 [Contact page](/contact)`,
+        content: `Sorry, I'm having trouble connecting right now. Please reach us directly:\n\n📞 **+1 (877) 785-1826** · ✉️ contact@1826pfs.com\n\n🌐 [Contact page](/contact)`,
         source: "system",
         timestamp: new Date(),
         showContactForm: false,

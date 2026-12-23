@@ -21,7 +21,7 @@ export default function CTABanner({
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(135deg, rgb(14,55,105) 0%, rgb(23,84,154) 50%, rgb(41,112,196) 100%)",
+            "linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 58%, var(--color-surface-mid) 100%)",
           backgroundSize: "300% 300%",
         }}
       />
@@ -50,7 +50,7 @@ export default function CTABanner({
           <div
             className="max-w-2xl mx-auto p-6 sm:p-8 rounded-2xl"
             style={{
-              background: "rgba(8,15,30,0.5)",
+              background: "color-mix(in srgb, var(--color-surface-dark) 50%, transparent)",
               backdropFilter: "blur(12px)",
               border: "1px solid rgba(255,255,255,0.1)",
             }}

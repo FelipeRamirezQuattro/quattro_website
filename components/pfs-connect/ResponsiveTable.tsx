@@ -5,7 +5,7 @@ import type { Table } from "@/data/pfsConnect";
 export default function ResponsiveTable({ table }: { table: Table }) {
   return (
     <div className="rounded-2xl border border-pfs-border-light bg-white overflow-hidden sm:shadow-sm">
-      <table className="pc-table text-slate-600">
+      <table className="pc-table text-pfs-text-muted">
         <caption>{table.caption}</caption>
         <thead>
           <tr>

@@ -60,7 +60,7 @@ export function Block({ title, children }: { title: string; children: React.Reac
   return (
     <div>
       <h2 className="font-display font-bold text-2xl sm:text-3xl text-pfs-text-dark mb-5">{title}</h2>
-      <div className="space-y-4 font-body text-slate-600 leading-relaxed text-[17px]">{children}</div>
+      <div className="space-y-4 font-body text-pfs-text-muted leading-relaxed text-[17px]">{children}</div>
     </div>
   );
 }

@@ -20,7 +20,7 @@ const mdComponents = {
     <p className="mb-2 last:mb-0">{children}</p>
   ),
   strong: ({ children }: { children?: React.ReactNode }) => (
-    <strong style={{ color: "rgb(56, 189, 248)", fontWeight: 600 }}>
+    <strong style={{ color: "var(--color-accent)", fontWeight: 600 }}>
       {children}
     </strong>
   ),
@@ -30,7 +30,7 @@ const mdComponents = {
       target="_blank"
       rel="noopener noreferrer"
       style={{
-        color: "rgb(56, 189, 248)",
+        color: "var(--color-accent)",
         textDecoration: "underline",
         textUnderlineOffset: "2px",
       }}
@@ -80,7 +80,7 @@ export default function ChatMessages({
       className="flex-1 overflow-y-auto px-3 py-3 space-y-3"
       style={{
         scrollbarWidth: "thin",
-        scrollbarColor: "rgba(23,84,154,0.4) transparent",
+        scrollbarColor: "color-mix(in srgb, var(--color-primary) 40%, transparent) transparent",
       }}
       aria-live="polite"
       aria-label="Chat messages"
@@ -105,7 +105,7 @@ export default function ChatMessages({
                       className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold mt-0.5"
                       style={{
                         background:
-                          "linear-gradient(135deg, rgb(23, 84, 154), rgb(41, 112, 196))",
+                          "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))",
                         color: "white",
                         fontFamily: "Syne, sans-serif",
                       }}
@@ -116,9 +116,9 @@ export default function ChatMessages({
                     <div
                       className="rounded-2xl rounded-tl-sm px-3 py-3 text-sm leading-relaxed flex-1"
                       style={{
-                        background: "rgb(12, 22, 45)",
-                        border: "1px solid rgba(23, 84, 154, 0.3)",
-                        color: "rgb(220, 232, 248)",
+                        background: "var(--color-surface-mid)",
+                        border: "1px solid var(--color-border-dark)",
+                        color: "var(--color-text-primary)",
                         fontFamily: "DM Sans, sans-serif",
                       }}
                     >
@@ -138,9 +138,9 @@ export default function ChatMessages({
                               animate={{ opacity: 1, scale: 1 }}
                               className="mt-3 rounded-xl px-4 py-3 text-sm"
                               style={{
-                                background: "rgba(34, 197, 94, 0.1)",
-                                border: "1px solid rgba(34, 197, 94, 0.35)",
-                                color: "rgb(134, 239, 172)",
+                                background: "color-mix(in srgb, var(--color-success) 10%, transparent)",
+                                border: "1px solid color-mix(in srgb, var(--color-success-dark) 35%, transparent)",
+                                color: "var(--color-success-dark)",
                               }}
                             >
                               ✅ <strong>Message sent!</strong> We&apos;ll reach
@@ -163,7 +163,7 @@ export default function ChatMessages({
                         !msg.formSubmitted && (
                           <div
                             className="mt-2 text-sm"
-                            style={{ color: "rgb(134, 239, 172)" }}
+                            style={{ color: "var(--color-success-dark)" }}
                           >
                             ✅ Your info is already on the way — we&apos;ll be
                             in touch!
@@ -179,7 +179,7 @@ export default function ChatMessages({
                     className="rounded-2xl rounded-tr-sm px-4 py-3 text-sm leading-relaxed"
                     style={{
                       background:
-                        "linear-gradient(135deg, rgb(23, 84, 154), rgb(41, 112, 196))",
+                        "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))",
                       color: "white",
                       fontFamily: "DM Sans, sans-serif",
                     }}
@@ -207,9 +207,9 @@ export default function ChatMessages({
               onClick={() => dispatchQuickReply(reply)}
               className="px-3 py-1.5 rounded-full text-xs font-medium transition-all hover:scale-105 active:scale-95"
               style={{
-                background: "rgba(23, 84, 154, 0.2)",
-                border: "1px solid rgba(23, 84, 154, 0.5)",
-                color: "rgb(56, 189, 248)",
+                background: "color-mix(in srgb, var(--color-primary) 20%, transparent)",
+                border: "1px solid color-mix(in srgb, var(--color-primary) 50%, transparent)",
+                color: "var(--color-accent)",
                 fontFamily: "DM Sans, sans-serif",
                 cursor: "pointer",
               }}
@@ -234,7 +234,7 @@ export default function ChatMessages({
               className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold"
               style={{
                 background:
-                  "linear-gradient(135deg, rgb(23, 84, 154), rgb(41, 112, 196))",
+                  "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))",
                 color: "white",
                 fontFamily: "Syne, sans-serif",
               }}
@@ -245,8 +245,8 @@ export default function ChatMessages({
             <div
               className="rounded-2xl rounded-tl-sm px-4 py-3"
               style={{
-                background: "rgb(12, 22, 45)",
-                border: "1px solid rgba(23, 84, 154, 0.3)",
+                background: "var(--color-surface-mid)",
+                border: "1px solid var(--color-border-dark)",
               }}
             >
               <ChatTypingIndicator />

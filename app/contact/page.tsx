@@ -6,7 +6,10 @@ import {
   MessageCircle,
   Users,
   PlayCircle,
+  Building2,
+  Camera,
 } from "lucide-react";
+import { mapsUrl, pfs, quattro } from "@/data/contact";
 import ContactForm from "@/components/sections/ContactForm";
 import AnimatedSection, { AnimatedItem } from "@/components/ui/AnimatedSection";
 
@@ -17,36 +20,63 @@ export const metadata: Metadata = {
 };
 
 const contactItems = [
+  ...pfs.phones.map((p) => ({
+    icon: Phone,
+    label: `Phone · ${p.label}`,
+    value: p.display,
+    href: `tel:${p.tel}`,
+  })),
   {
     icon: Phone,
-    label: "Phone",
-    value: "(432) 363-4009",
-    href: "tel:+14323634009",
+    label: `Phone · ${quattro.phone.label}`,
+    value: quattro.phone.display,
+    href: `tel:${quattro.phone.tel}`,
   },
   {
     icon: Mail,
-    label: "Email",
-    value: "info@quattroapps.com",
-    href: "mailto:info@quattroapps.com",
+    label: "Email · Paige Financial Services",
+    value: pfs.email,
+    href: `mailto:${pfs.email}`,
   },
-  { icon: MapPin, label: "Location", value: "United States", href: "#" },
+  {
+    icon: Mail,
+    label: "Email · Software & technical",
+    value: quattro.email,
+    href: `mailto:${quattro.email}`,
+  },
+  ...pfs.addresses.map((a) => ({
+    icon: MapPin,
+    label: `${a.label} office`,
+    value: `${a.street}, ${a.city}, ${a.region} ${a.postalCode}`,
+    href: mapsUrl(a),
+  })),
 ];
 
 const socialLinks = [
   {
     icon: MessageCircle,
-    label: "Facebook",
-    href: "https://www.facebook.com/quattroapps",
+    label: "Quattro Software on Facebook",
+    href: quattro.facebook,
   },
   {
     icon: Users,
-    label: "LinkedIn",
-    href: "https://www.linkedin.com/company/quattro-apps/",
+    label: "Quattro Software on LinkedIn",
+    href: quattro.linkedin,
+  },
+  {
+    icon: Building2,
+    label: "Paige Financial Services on LinkedIn",
+    href: pfs.linkedin,
+  },
+  {
+    icon: Camera,
+    label: "Paige Financial Services on Instagram",
+    href: pfs.instagram,
   },
   {
     icon: PlayCircle,
-    label: "YouTube",
-    href: "https://www.youtube.com/@QuattroSoftware",
+    label: "Quattro Software on YouTube",
+    href: quattro.youtube,
   },
 ];
 

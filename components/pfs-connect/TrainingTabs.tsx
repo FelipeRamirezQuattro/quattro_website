@@ -68,7 +68,7 @@ export default function TrainingTabs({ categories }: { categories: Cat[] }) {
           className="rounded-2xl bg-white border border-pfs-border-light p-6"
         >
           <p className="font-body text-pfs-text-dark font-medium mb-3">{c.answer}</p>
-          <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 list-disc pl-5 text-slate-600 font-body">
+          <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 list-disc pl-5 text-pfs-text-muted font-body">
             {c.items.map((i) => (
               <li key={i}>{i}</li>
             ))}

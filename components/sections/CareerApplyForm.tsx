@@ -70,7 +70,7 @@ export default function CareerApplyForm() {
       </p>
 
       {status === "success" ? (
-        <p className="text-green-400 text-sm">
+        <p className="text-pfs-success-dark text-sm">
           Application submitted successfully. We will contact you soon.
         </p>
       ) : (
@@ -82,7 +82,7 @@ export default function CareerApplyForm() {
               className="w-full h-11 px-3 rounded-lg bg-pfs-surface-mid border border-pfs-border-dark text-white placeholder-pfs-text-secondary/60 focus:outline-none focus:border-pfs-accent"
             />
             {errors.name && (
-              <p className="text-red-400 text-xs mt-1">{errors.name.message}</p>
+              <p className="text-pfs-error-dark text-xs mt-1">{errors.name.message}</p>
             )}
           </div>
 
@@ -94,7 +94,7 @@ export default function CareerApplyForm() {
               className="w-full h-11 px-3 rounded-lg bg-pfs-surface-mid border border-pfs-border-dark text-white placeholder-pfs-text-secondary/60 focus:outline-none focus:border-pfs-accent"
             />
             {errors.email && (
-              <p className="text-red-400 text-xs mt-1">
+              <p className="text-pfs-error-dark text-xs mt-1">
                 {errors.email.message}
               </p>
             )}
@@ -107,7 +107,7 @@ export default function CareerApplyForm() {
               className="w-full h-11 px-3 rounded-lg bg-pfs-surface-mid border border-pfs-border-dark text-white placeholder-pfs-text-secondary/60 focus:outline-none focus:border-pfs-accent"
             />
             {errors.position && (
-              <p className="text-red-400 text-xs mt-1">
+              <p className="text-pfs-error-dark text-xs mt-1">
                 {errors.position.message}
               </p>
             )}
@@ -121,14 +121,14 @@ export default function CareerApplyForm() {
               className="w-full px-3 py-2 rounded-lg bg-pfs-surface-mid border border-pfs-border-dark text-white placeholder-pfs-text-secondary/60 focus:outline-none focus:border-pfs-accent"
             />
             {errors.message && (
-              <p className="text-red-400 text-xs mt-1">
+              <p className="text-pfs-error-dark text-xs mt-1">
                 {errors.message.message}
               </p>
             )}
           </div>
 
           {status === "error" && (
-            <p className="text-red-400 text-sm">{error}</p>
+            <p className="text-pfs-error-dark text-sm">{error}</p>
           )}
 
           <Button type="submit" loading={isSubmitting}>

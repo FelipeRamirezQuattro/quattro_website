@@ -5,7 +5,10 @@ import {
   PlayCircle,
   Users,
   ExternalLink,
+  Building2,
+  Camera,
 } from "lucide-react";
+import { pfs, primaryPhone, quattro } from "@/data/contact";
 
 export default function TopBar() {
   return (
@@ -16,18 +19,18 @@ export default function TopBar() {
       {/* Left — contact + socials */}
       <div className="flex items-center gap-4 text-pfs-text-secondary">
         <a
-          href="tel:+14323634009"
+          href={`tel:${primaryPhone.tel}`}
           className="flex items-center gap-1.5 hover:text-pfs-accent transition-colors"
         >
           <Phone size={12} />
-          <span>(432) 363-4009</span>
+          <span>{primaryPhone.display}</span>
         </a>
 
-        <span className="opacity-30">|</span>
+        <span className="opacity-30" aria-hidden="true">|</span>
 
         <div className="flex items-center gap-2">
           <a
-            href="https://www.facebook.com/quattroapps"
+            href={quattro.facebook}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Facebook"
@@ -36,7 +39,7 @@ export default function TopBar() {
             <MessageCircle size={13} />
           </a>
           <a
-            href="https://www.youtube.com/@QuattroSoftware"
+            href={quattro.youtube}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="YouTube"
@@ -45,13 +48,31 @@ export default function TopBar() {
             <PlayCircle size={13} />
           </a>
           <a
-            href="https://www.linkedin.com/company/quattro-apps/"
+            href={quattro.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="LinkedIn"
+            aria-label="Quattro Software on LinkedIn"
             className="hover:text-pfs-accent transition-colors"
           >
             <Users size={13} />
+          </a>
+          <a
+            href={pfs.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Paige Financial Services on LinkedIn"
+            className="hover:text-pfs-accent transition-colors"
+          >
+            <Building2 size={13} />
+          </a>
+          <a
+            href={pfs.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Paige Financial Services on Instagram"
+            className="hover:text-pfs-accent transition-colors"
+          >
+            <Camera size={13} />
           </a>
         </div>
       </div>
@@ -59,7 +80,7 @@ export default function TopBar() {
       {/* Right — CTAs */}
       <div className="flex items-center gap-3">
         <a
-          href="https://support.quattroapps.app/"
+          href={quattro.support}
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-1 px-3 py-1 rounded-full border border-pfs-border-dark text-pfs-text-secondary hover:border-pfs-accent hover:text-pfs-accent transition-all"
@@ -68,7 +89,7 @@ export default function TopBar() {
         </a>
         <Link
           href="/contact"
-          className="flex items-center gap-1 px-3 py-1 rounded-full bg-pfs-primary text-white hover:bg-pfs-primary-light transition-colors"
+          className="flex items-center gap-1 px-3 py-1 rounded-full bg-pfs-primary text-white hover:bg-pfs-primary-dark transition-colors"
         >
           Free Consultation →
         </Link>

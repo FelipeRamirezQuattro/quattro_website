@@ -4,28 +4,35 @@
 
 /* ── PFS Connect Brand Tokens ──────────────────────────────────────────────── */
 :root {
-  --color-primary: rgb(23, 84, 154);
-  --color-primary-light: rgb(41, 112, 196);
-  --color-primary-dark: rgb(14, 55, 105);
-  --color-primary-glow: rgba(23, 84, 154, 0.3);
+  --color-primary: #17549a;
+  --color-primary-light: #4c93e0;
+  --color-primary-dark: #0e3769;
+  --color-orange: #f28c28;
+  --color-orange-dark: #f59a3c;
+  --color-orange-text: #b45309;
+  --color-red: #d63e2e;
+  --color-red-dark: #e8503f;
 
-  --color-accent: rgb(56, 189, 248);
-  --color-accent-2: rgb(99, 210, 255);
+  --color-accent: #4c93e0;
+  --color-accent-2: #f59a3c;
 
-  --color-surface-dark: rgb(8, 15, 30);
-  --color-surface-mid: rgb(12, 22, 45);
-  --color-surface-light: rgb(248, 250, 253);
-  --color-surface-white: rgb(255, 255, 255);
+  --color-surface-dark: #0b1e3a;
+  --color-surface-mid: #12294d;
+  --color-surface-light: #eef3fa;
+  --color-surface-white: #ffffff;
 
-  --color-text-primary: rgb(240, 245, 255);
-  --color-text-secondary: rgb(148, 172, 209);
-  --color-text-dark: rgb(15, 23, 42);
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b6c6de;
+  --color-text-dark: #1e293b;
+  --color-text-muted: #475569;
 
-  --color-border-dark: rgba(23, 84, 154, 0.25);
-  --color-border-light: rgba(23, 84, 154, 0.12);
+  --color-border-dark: rgba(76, 147, 224, 0.28);
+  --color-border-light: #d5dfec;
 
-  --color-success: rgb(34, 197, 94);
-  --color-error: rgb(239, 68, 68);
+  --color-success: #15803d;
+  --color-success-dark: #86efac;
+  --color-error: #b91c1c;
+  --color-error-dark: #fca5a5;
 }
 
 /* ── Base resets ───────────────────────────────────────────────────────── */
@@ -70,8 +77,8 @@ body {
 
 /* ── Selection tint ────────────────────────────────────────────────────── */
 ::selection {
-  background: rgba(23, 84, 154, 0.35);
-  color: #fff;
+  background: color-mix(in srgb, var(--color-primary-light) 35%, transparent);
+  color: var(--color-text-primary);
 }
 
 /* ── Animated gradient mesh background ─────────────────────────────────── */
@@ -100,8 +107,8 @@ body {
 /* ── Animated grid overlay ──────────────────────────────────────────────── */
 .grid-overlay {
   background-image:
-    linear-gradient(rgba(23, 84, 154, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(23, 84, 154, 0.07) 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--color-primary-light) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--color-primary-light) 8%, transparent) 1px, transparent 1px);
   background-size: 60px 60px;
 }
 
@@ -128,18 +135,16 @@ body {
 
 /* ── Glow pulse ─────────────────────────────────────────────────────────── */
 .glow-pulse {
-  animation: pulseGlow 2s ease-in-out infinite;
+  animation: none;
 }
 
 @keyframes pulseGlow {
   0%,
   100% {
-    box-shadow: 0 0 20px var(--color-primary-glow);
+    box-shadow: none;
   }
   50% {
-    box-shadow:
-      0 0 40px rgba(23, 84, 154, 0.7),
-      0 0 80px rgba(23, 84, 154, 0.3);
+    box-shadow: none;
   }
 }
 
@@ -172,9 +177,9 @@ body {
 .gradient-text {
   background: linear-gradient(
     90deg,
-    var(--color-primary),
-    var(--color-accent),
-    var(--color-primary)
+    var(--color-primary-light),
+    var(--color-orange-dark),
+    var(--color-primary-light)
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
@@ -187,8 +192,7 @@ body {
 .card-glow:hover {
   box-shadow:
     0 0 0 1px var(--color-primary),
-    0 8px 32px rgba(23, 84, 154, 0.25),
-    0 0 60px rgba(23, 84, 154, 0.1);
+    0 8px 24px color-mix(in srgb, var(--color-primary-dark) 18%, transparent);
 }
 
 a {
@@ -232,7 +236,7 @@ a {
   font-weight: 600;
   font-size: 0.875rem;
   color: var(--color-primary);
-  background: rgba(23, 84, 154, 0.06);
+  background: color-mix(in srgb, var(--color-primary) 6%, transparent);
 }
 .pc-table tbody th {
   font-weight: 600;
@@ -257,7 +261,7 @@ a {
     margin-bottom: 0.75rem;
     border: 1px solid var(--color-border-light);
     border-radius: 0.75rem;
-    background: #fff;
+    background: var(--color-surface-white);
     overflow: hidden;
   }
   .pc-table th,

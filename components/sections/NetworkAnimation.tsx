@@ -57,7 +57,8 @@ export default function NetworkAnimation() {
               y1={from.cy}
               x2={to.cx}
               y2={to.cy}
-              stroke="rgba(23,84,154,0.35)"
+              stroke="var(--color-primary)"
+              strokeOpacity="0.35"
               strokeWidth="1"
               initial={{ pathLength: 0, opacity: 0 }}
               animate={{ pathLength: 1, opacity: 1 }}
@@ -70,7 +71,7 @@ export default function NetworkAnimation() {
         {NODES.map((node, i) => {
           const isHub = node.id === 0;
           const r = isHub ? 14 : 7;
-          const color = isHub ? "rgb(23,84,154)" : "rgb(56,189,248)";
+          const color = isHub ? "var(--color-primary)" : "var(--color-accent)";
           const glowSize = isHub ? 22 : 12;
 
           return (
@@ -81,7 +82,8 @@ export default function NetworkAnimation() {
                 cy={node.cy}
                 r={glowSize}
                 fill="none"
-                stroke={isHub ? "rgba(23,84,154,0.25)" : "rgba(56,189,248,0.2)"}
+                stroke={isHub ? "var(--color-primary)" : "var(--color-accent)"}
+                strokeOpacity={isHub ? 0.25 : 0.2}
                 strokeWidth="1"
                 initial={{ scale: 0, opacity: 0 }}
                 animate={{ scale: [1, 1.4, 1], opacity: [0.4, 0, 0.4] }}
@@ -112,7 +114,8 @@ export default function NetworkAnimation() {
           cy={150}
           r={20}
           fill="none"
-          stroke="rgba(56,189,248,0.4)"
+          stroke="var(--color-accent)"
+          strokeOpacity="0.4"
           strokeWidth="1.5"
           strokeDasharray="4 3"
           animate={{ rotate: 360 }}

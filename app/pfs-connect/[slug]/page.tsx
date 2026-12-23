@@ -83,7 +83,7 @@ export default async function PfsConnectServicePage({ params }: { params: Promis
                   className="block rounded-xl bg-white border border-pfs-border-light p-4 hover:border-pfs-primary/50 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-pfs-primary"
                 >
                   <span className="font-display font-bold text-pfs-text-dark">{o.title}</span>
-                  <span className="block font-body text-sm text-slate-600 mt-1">&ldquo;{o.quote}&rdquo;</span>
+                  <span className="block font-body text-sm text-pfs-text-muted mt-1">&ldquo;{o.quote}&rdquo;</span>
                 </Link>
               </li>
             ))}

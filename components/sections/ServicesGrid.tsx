@@ -23,7 +23,7 @@ const cards = [
     body: "The right tools, connected and supported: software selection, setup, migration, integration, training, and ongoing support for your business systems.",
     cta: "Explore PFS Connect",
     href: "/pfs-connect",
-    glow: "rgba(56,189,248,0.3)",
+    glow: "color-mix(in srgb, var(--color-primary) 30%, transparent)",
   },
   {
     Icon: Bot,
@@ -31,7 +31,7 @@ const cards = [
     body: "Deploy practical AI across your operations with agents, workflow automation, real-time data pipelines, and consulting that maps opportunity to execution.",
     cta: "Explore AI Services",
     href: "/services/ai-solutions",
-    glow: "rgba(14,165,233,0.32)",
+    glow: "color-mix(in srgb, var(--color-accent) 24%, transparent)",
   },
   {
     Icon: Code2,
@@ -39,7 +39,7 @@ const cards = [
     body: "Technology is amazing, but sometimes you need help getting everything to work together. That's where we come in to design an app built to solve your specific challenges.",
     cta: "View Solutions",
     href: "/services/custom-applications",
-    glow: "rgba(23,84,154,0.3)",
+    glow: "color-mix(in srgb, var(--color-primary) 30%, transparent)",
   },
   {
     Icon: Monitor,
@@ -47,7 +47,7 @@ const cards = [
     body: "Nowadays, more and more people are on the internet. Let's work together to share your company's story in a website that stands apart.",
     cta: "See Designs",
     href: "/services/website-development",
-    glow: "rgba(56,189,248,0.2)",
+    glow: "color-mix(in srgb, var(--color-orange-dark) 18%, transparent)",
   },
   {
     Icon: BarChart3,
@@ -55,7 +55,7 @@ const cards = [
     body: "Using QuickBooks but need an extra function? Let us create the app and integrate straight into QuickBooks for you to improve your business' success.",
     cta: "View Specifics",
     href: "/services/quickbooks",
-    glow: "rgba(41,112,196,0.3)",
+    glow: "color-mix(in srgb, var(--color-primary) 24%, transparent)",
   },
   {
     Icon: Settings2,
@@ -63,7 +63,7 @@ const cards = [
     body: "We help you choose, set up, and connect the right software for your business, from assessment and data migration to training and ongoing support.",
     cta: "See How We Help",
     href: "/services/software-solutions",
-    glow: "rgba(14,165,233,0.26)",
+    glow: "color-mix(in srgb, var(--color-accent) 20%, transparent)",
   },
   {
     Icon: Layers,
@@ -71,7 +71,7 @@ const cards = [
     body: "Extend your Microsoft 365 ecosystem with low-code apps and automated flows that connect seamlessly with SharePoint, Teams, and the tools you already use.",
     cta: "Explore Power Apps",
     href: "/microsoft-power-apps",
-    glow: "rgba(56,189,248,0.24)",
+    glow: "color-mix(in srgb, var(--color-orange-dark) 16%, transparent)",
   },
   {
     Icon: Users,
@@ -79,7 +79,7 @@ const cards = [
     body: "Augment your team with vetted developers, QA analysts, and IT specialists who fit into your workflows quickly and stay supported along the way.",
     cta: "Find Talent",
     href: "/it-technical-support",
-    glow: "rgba(23,84,154,0.32)",
+    glow: "color-mix(in srgb, var(--color-primary) 32%, transparent)",
   },
 ];
 
@@ -94,7 +94,7 @@ export default function ServicesGrid() {
           <h2 className="font-display font-bold text-2xl sm:text-4xl lg:text-5xl text-pfs-text-dark mb-3 sm:mb-4">
             Our Custom Technology Solutions
           </h2>
-          <p className="font-body text-base sm:text-lg text-gray-500 max-w-2xl mx-auto">
+          <p className="font-body text-base sm:text-lg text-pfs-text-muted max-w-2xl mx-auto">
             From custom apps to QuickBooks integrations — we build what your
             business actually needs.
           </p>
@@ -118,7 +118,7 @@ export default function ServicesGrid() {
                   <div
                     className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl flex items-center justify-center mb-5 sm:mb-6 transition-all duration-300 group-hover:scale-110"
                     style={{
-                      background: `linear-gradient(135deg, ${glow}, rgba(12,22,45,1))`,
+                      background: `linear-gradient(135deg, ${glow}, var(--color-surface-mid))`,
                       border: `1px solid ${glow}`,
                     }}
                   >
@@ -126,7 +126,7 @@ export default function ServicesGrid() {
                       whileHover={{ rotate: 360 }}
                       transition={{ duration: 0.6 }}
                     >
-                      <Icon size={24} color="rgb(56,189,248)" />
+                      <Icon size={24} color="var(--color-accent)" />
                     </motion.div>
                   </div>
 

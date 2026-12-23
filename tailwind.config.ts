@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import { brandColors, withAlpha } from "./lib/brandColors";
 
 const config: Config = {
   content: [
@@ -10,29 +11,36 @@ const config: Config = {
     extend: {
       colors: {
         pfs: {
-          primary: "rgb(23, 84, 154)",
-          "primary-light": "rgb(41, 112, 196)",
-          "primary-dark": "rgb(14, 55, 105)",
-          "primary-glow": "rgba(23, 84, 154, 0.3)",
-          accent: "rgb(56, 189, 248)",
-          "accent-2": "rgb(99, 210, 255)",
+          primary: brandColors.blue,
+          "primary-light": brandColors.darkBlue,
+          "primary-dark": brandColors.navy,
+          orange: brandColors.orange,
+          "orange-dark": brandColors.darkOrange,
+          "orange-text": brandColors.orangeText,
+          red: brandColors.red,
+          "red-dark": brandColors.darkRed,
+          accent: brandColors.darkBlue,
+          "accent-2": brandColors.darkOrange,
           surface: {
-            dark: "rgb(8, 15, 30)",
-            mid: "rgb(12, 22, 45)",
-            light: "rgb(248, 250, 253)",
-            white: "rgb(255, 255, 255)",
+            dark: brandColors.darkBackground,
+            mid: brandColors.darkSurface,
+            light: brandColors.softBackground,
+            white: brandColors.background,
           },
           text: {
-            primary: "rgb(240, 245, 255)",
-            secondary: "rgb(148, 172, 209)",
-            dark: "rgb(15, 23, 42)",
+            primary: brandColors.darkText,
+            secondary: brandColors.darkMutedText,
+            dark: brandColors.bodyText,
+            muted: brandColors.mutedText,
           },
           border: {
-            dark: "rgba(23, 84, 154, 0.25)",
-            light: "rgba(23, 84, 154, 0.12)",
+            dark: withAlpha(brandColors.darkBlue, 0.28),
+            light: brandColors.border,
           },
-          success: "rgb(34, 197, 94)",
-          error: "rgb(239, 68, 68)",
+          success: brandColors.success,
+          "success-dark": brandColors.successDark,
+          error: brandColors.error,
+          "error-dark": brandColors.errorDark,
         },
       },
       fontFamily: {
@@ -57,8 +65,8 @@ const config: Config = {
           "50%": { transform: "translateY(-20px)" },
         },
         pulseGlow: {
-          "0%, 100%": { boxShadow: "0 0 20px rgba(23, 84, 154, 0.3)" },
-          "50%": { boxShadow: "0 0 40px rgba(23, 84, 154, 0.7)" },
+          "0%, 100%": { boxShadow: "none" },
+          "50%": { boxShadow: "none" },
         },
         marquee: {
           "0%": { transform: "translateX(0%)" },

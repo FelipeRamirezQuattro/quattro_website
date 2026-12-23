@@ -46,10 +46,10 @@ export default function ChatWidget() {
             style={{
               width: "min(440px, calc(100vw - 20px))",
               height: "min(680px, calc(100vh - 100px))",
-              background: "rgb(8, 15, 30)",
-              border: "1px solid rgba(23, 84, 154, 0.4)",
+              background: "var(--color-surface-dark)",
+              border: "1px solid var(--color-border-dark)",
               boxShadow:
-                "0 32px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(23,84,154,0.15), inset 0 1px 0 rgba(255,255,255,0.04)",
+                "0 32px 80px rgba(0,0,0,0.7), 0 0 0 1px var(--color-border-dark), inset 0 1px 0 rgba(255,255,255,0.04)",
             }}
           >
             {/* Header */}
@@ -57,8 +57,8 @@ export default function ChatWidget() {
               className="flex-shrink-0 flex items-center justify-between px-4 py-3"
               style={{
                 background:
-                  "linear-gradient(135deg, rgb(10, 18, 36) 0%, rgb(14, 28, 56) 100%)",
-                borderBottom: "1px solid rgba(23, 84, 154, 0.35)",
+                  "linear-gradient(135deg, var(--color-surface-dark) 0%, var(--color-surface-mid) 100%)",
+                borderBottom: "1px solid var(--color-border-dark)",
               }}
             >
               <div className="flex items-center gap-3">
@@ -67,10 +67,10 @@ export default function ChatWidget() {
                   className="w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0"
                   style={{
                     background:
-                      "linear-gradient(135deg, rgb(23, 84, 154), rgb(41, 112, 196))",
+                      "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))",
                     color: "white",
                     fontFamily: "Syne, sans-serif",
-                    boxShadow: "0 0 0 2px rgba(56, 189, 248, 0.2)",
+                    boxShadow: "0 0 0 2px color-mix(in srgb, var(--color-orange-dark) 24%, transparent)",
                   }}
                 >
                   Q
@@ -79,7 +79,7 @@ export default function ChatWidget() {
                   <p
                     className="text-sm font-semibold leading-none"
                     style={{
-                      color: "rgb(220, 232, 248)",
+                      color: "var(--color-text-primary)",
                       fontFamily: "Syne, sans-serif",
                     }}
                   >
@@ -89,8 +89,8 @@ export default function ChatWidget() {
                     <span
                       className="inline-block w-1.5 h-1.5 rounded-full"
                       style={{
-                        background: "rgb(34, 197, 94)",
-                        boxShadow: "0 0 4px rgb(34, 197, 94)",
+                        background: "var(--color-success-dark)",
+                        boxShadow: "none",
                         animation:
                           "pulse 2s cubic-bezier(0.4,0,0.6,1) infinite",
                       }}
@@ -99,7 +99,7 @@ export default function ChatWidget() {
                     <span
                       className="text-xs"
                       style={{
-                        color: "rgb(134, 239, 172)",
+                        color: "var(--color-success-dark)",
                         fontFamily: "DM Sans, sans-serif",
                       }}
                     >
@@ -113,12 +113,12 @@ export default function ChatWidget() {
                 onClick={closeChat}
                 aria-label="Minimize chat"
                 className="p-1.5 rounded-lg transition-colors"
-                style={{ color: "rgba(148, 172, 209, 0.7)" }}
+                style={{ color: "color-mix(in srgb, var(--color-text-secondary) 70%, transparent)" }}
                 onMouseEnter={(e) =>
-                  (e.currentTarget.style.color = "rgb(220, 232, 248)")
+                  (e.currentTarget.style.color = "var(--color-text-primary)")
                 }
                 onMouseLeave={(e) =>
-                  (e.currentTarget.style.color = "rgba(148, 172, 209, 0.7)")
+                  (e.currentTarget.style.color = "color-mix(in srgb, var(--color-text-secondary) 70%, transparent)")
                 }
               >
                 <Minimize2 size={16} aria-hidden="true" />
@@ -149,11 +149,11 @@ export default function ChatWidget() {
         className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full flex items-center justify-center shadow-2xl"
         style={{
           background: isOpen
-            ? "rgb(12, 22, 45)"
-            : "linear-gradient(135deg, rgb(23, 84, 154), rgb(41, 112, 196))",
+            ? "var(--color-surface-mid)"
+            : "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))",
           border: isOpen
-            ? "2px solid rgba(23,84,154,0.5)"
-            : "2px solid rgba(56,189,248,0.2)",
+            ? "2px solid var(--color-border-dark)"
+            : "2px solid color-mix(in srgb, var(--color-orange-dark) 24%, transparent)",
           color: "white",
           cursor: "pointer",
         }}
@@ -161,11 +161,7 @@ export default function ChatWidget() {
           isOpen
             ? { scale: 1 }
             : {
-                boxShadow: [
-                  "0 0 0 0 rgba(56,189,248,0)",
-                  "0 0 0 10px rgba(56,189,248,0.12)",
-                  "0 0 0 0 rgba(56,189,248,0)",
-                ],
+                boxShadow: "0 8px 24px rgba(0,0,0,0.28)",
               }
         }
         transition={

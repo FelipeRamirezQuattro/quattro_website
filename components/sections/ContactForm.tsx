@@ -87,19 +87,19 @@ export default function ContactForm() {
       <h2 className="font-display font-bold text-xl sm:text-2xl text-pfs-text-dark mb-2">
         Send Us a Message
       </h2>
-      <p className="font-body text-sm sm:text-base text-slate-500 mb-5 sm:mb-6">
+      <p className="font-body text-sm sm:text-base text-pfs-text-muted mb-5 sm:mb-6">
         Tell us what you are building and we will get back within one business
         day.
       </p>
 
       {submitted ? (
-        <div className="rounded-xl border border-green-200 bg-green-50 p-4 flex items-start gap-3">
-          <CheckCircle2 className="text-green-600 shrink-0 mt-0.5" size={20} />
+        <div className="rounded-xl border border-pfs-success/30 bg-pfs-success/10 p-4 flex items-start gap-3">
+          <CheckCircle2 className="text-pfs-success shrink-0 mt-0.5" size={20} />
           <div>
-            <p className="font-body font-semibold text-green-900">
+            <p className="font-body font-semibold text-pfs-text-dark">
               Message Sent
             </p>
-            <p className="font-body text-sm text-green-700">
+            <p className="font-body text-sm text-pfs-success">
               Thank you. Our team will contact you shortly.
             </p>
           </div>
@@ -113,7 +113,7 @@ export default function ContactForm() {
             <Field label="Full Name" error={errors.name?.message}>
               <input
                 {...register("name")}
-                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-slate-400 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
+                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-pfs-text-muted/70 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
               />
             </Field>
 
@@ -121,7 +121,7 @@ export default function ContactForm() {
               <input
                 type="email"
                 {...register("email")}
-                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-slate-400 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
+                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-pfs-text-muted/70 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
               />
             </Field>
           </div>
@@ -130,14 +130,14 @@ export default function ContactForm() {
             <Field label="Phone" error={errors.phone?.message}>
               <input
                 {...register("phone")}
-                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-slate-400 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
+                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-pfs-text-muted/70 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
               />
             </Field>
 
             <Field label="Company" error={errors.company?.message}>
               <input
                 {...register("company")}
-                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-slate-400 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
+                className="w-full h-11 px-3 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-pfs-text-muted/70 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
               />
             </Field>
           </div>
@@ -160,7 +160,7 @@ export default function ContactForm() {
             <textarea
               rows={5}
               {...register("message")}
-              className="w-full px-3 py-2 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-slate-400 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
+              className="w-full px-3 py-2 rounded-lg border border-pfs-border-light bg-white text-pfs-text-dark placeholder:text-pfs-text-muted/70 [color-scheme:light] focus:outline-none focus:ring-2 focus:ring-pfs-primary/30 focus:border-pfs-primary"
             />
           </Field>
 
@@ -171,19 +171,19 @@ export default function ContactForm() {
                 {...register("consent")}
                 className="mt-1"
               />
-              <span className="font-body text-sm text-slate-600">
+              <span className="font-body text-sm text-pfs-text-muted">
                 I consent to PFS Connect storing my submitted information
                 so they can respond to my inquiry.
               </span>
             </label>
             {errors.consent && (
-              <p className="text-red-500 text-xs mt-1">
+              <p className="text-pfs-error text-xs mt-1">
                 {errors.consent.message}
               </p>
             )}
           </div>
 
-          {error && <p className="text-red-500 text-sm">{error}</p>}
+          {error && <p className="text-pfs-error text-sm">{error}</p>}
 
           <Button
             type="submit"
@@ -209,11 +209,11 @@ function Field({
 }) {
   return (
     <div>
-      <label className="block font-body text-sm font-medium text-slate-700 mb-1.5">
+      <label className="block font-body text-sm font-medium text-pfs-text-dark mb-1.5">
         {label}
       </label>
       {children}
-      {error && <p className="text-red-500 text-xs mt-1">{error}</p>}
+      {error && <p className="text-pfs-error text-xs mt-1">{error}</p>}
     </div>
   );
 }

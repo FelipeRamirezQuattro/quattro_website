@@ -37,8 +37,8 @@ export default function ChatInput({ onSend, isTyping }: Props) {
     <div
       className="px-3 py-3 flex items-center gap-2 flex-shrink-0"
       style={{
-        borderTop: "1px solid rgba(23, 84, 154, 0.2)",
-        background: "rgb(8, 15, 30)",
+        borderTop: "1px solid var(--color-border-dark)",
+        background: "var(--color-surface-dark)",
       }}
     >
       <input
@@ -50,16 +50,16 @@ export default function ChatInput({ onSend, isTyping }: Props) {
         disabled={isTyping}
         className="flex-1 px-3 py-2 rounded-xl text-sm outline-none transition-all disabled:opacity-50"
         style={{
-          background: "rgb(12, 22, 45)",
-          border: "1px solid rgba(23, 84, 154, 0.3)",
-          color: "rgb(220, 232, 248)",
+          background: "var(--color-surface-mid)",
+          border: "1px solid var(--color-border-dark)",
+          color: "var(--color-text-primary)",
           fontFamily: "DM Sans, sans-serif",
         }}
         onFocus={(e) => {
-          e.target.style.borderColor = "rgb(56, 189, 248)";
+          e.target.style.borderColor = "var(--color-accent)";
         }}
         onBlur={(e) => {
-          e.target.style.borderColor = "rgba(23, 84, 154, 0.3)";
+          e.target.style.borderColor = "var(--color-border-dark)";
         }}
       />
       <motion.button
@@ -70,8 +70,8 @@ export default function ChatInput({ onSend, isTyping }: Props) {
         className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 transition-all"
         style={{
           background: canSend
-            ? "linear-gradient(135deg, rgb(23, 84, 154), rgb(41, 112, 196))"
-            : "rgba(23, 84, 154, 0.2)",
+            ? "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))"
+            : "color-mix(in srgb, var(--color-primary) 20%, transparent)",
           cursor: canSend ? "pointer" : "not-allowed",
         }}
         aria-label="Send message"
